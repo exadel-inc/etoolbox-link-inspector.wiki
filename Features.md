@@ -1,0 +1,1 @@
+This section describes main features of the **EToolbox Link Inspector**
