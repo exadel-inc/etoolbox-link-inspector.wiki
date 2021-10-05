@@ -1,4 +1,4 @@
-<img src="images/link-inspector-logo.svg" width=300 align=right>
+<img src="images/link-inspector-logo.svg" width=300 align=left>
 
 **EToolbox Link Inspector** is a tool for Adobe Experience Manger (AEM) that collects broken links (external/internal) under the specified content path. The tool generates a comprehensive report with the detailed information about broken links and provides content managers with a possibility to fix batches of broken links via UI dialog.
 
